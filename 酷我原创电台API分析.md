@@ -78,3 +78,14 @@
 		        }
 		    ]
 		}
+
+* 分析:
+    * `ret` : 状态码，成功时为`OK`失败是为`end gt total`
+    * `total` : 栏目数据总数
+    * `musiclist` : 音乐数组
+        * `yr` : 节目的日期
+        * `musicrid` : 音乐的ID，获取音频数据的时候要用
+        * `name` : 节目名称
+        * `artist` : 主持人
+        * `album` :  所属专辑
+        * `formats` : 音质种类
