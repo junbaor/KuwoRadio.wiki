@@ -93,5 +93,10 @@
 ### 2. 获取音频地址
 * URL: `http://antiserver.kuwo.cn/anti.s?type=convert_url&rid=MUSIC_6559980&format=wma&response=url`
 * 参数:
-    * `rid` : 上一步中的`musicrid`，但要在前面加上“music_”,注意有下划线，对大小写不敏感
+    * `rid` : 上一步中的`musicrid`，但要在前面加上`music_`,注意有下划线，对大小写不敏感
     * `format` : 音频音频格式,目前已知候选值：`mp3`,`wma`,`aac`
+* 响应实例:
+
+         http://rg01.sycdn.kuwo.cn/4c68c9faa19f7eabcda06871db47fca7/5602ba83/resource/m1/40/63/1915016500.wma
+
+
