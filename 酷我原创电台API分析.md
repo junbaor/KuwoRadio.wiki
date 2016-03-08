@@ -12,12 +12,12 @@
 # API 分析
 
 ### 1. 电台节目列表
-* URL: `http://album.kuwo.cn/album/servlet/commkdtpage`  
+* URL: `http://album.kuwo.cn/album/servlet/commkdtpage?flag=2`  
 * 参数:
     * `flag` : 含义未知，不可省略,且只能等于2
     * `listid` : 电台栏目ID，不可省略,具体栏目对应的ID会在下面列出
-    * `pn` : 页码，可为空，缺省值 `0`
-    * `rn` : 分页条数，可为空，缺省值 `20`
+    * `pn` : 页码,可为空,缺省值 `0`
+    * `rn` : 分页条数,可为空,缺省值 `20`
 * 栏目ID:
 
          1. 吐小槽扒新闻
@@ -39,12 +39,13 @@
         17. 萱草私房歌
         18. 每日正能量
         19. 历史那点事
-        20. 空
-        21. 空
+        20. 放肆音乐
+        21. 微时光
         22. 小曹胡咧咧
         23. 情感热线
         24. 晚安蜜语
         25. 小明和小红的日常生活
+        26. 爆笑录音室
 
 * 响应实例:
 
@@ -80,7 +81,7 @@
 		}
 
 * 分析:
-    * `ret` : 状态码，成功时为`OK`失败是为`end gt total`
+    * `ret` : 状态码，成功时为`OK`失败时为`end gt total`
     * `total` : 栏目数据总数
     * `musiclist` : 音乐数组
         * `yr` : 节目的日期
@@ -93,7 +94,7 @@
 ### 2. 获取音频地址
 * URL: `http://antiserver.kuwo.cn/anti.s?type=convert_url&rid=MUSIC_6559980&format=wma&response=url`
 * 参数:
-    * `rid` : 上一步中的`musicrid`，但要在前面加上`music_`,注意有下划线，对大小写不敏感
+    * `rid` : 上一步中的`musicrid`,但要在前面加上`music_`,注意有下划线,对大小写不敏感
     * `format` : 音频音频格式,目前已知候选值：`mp3`,`wma`,`aac`
 * 响应实例:
 
